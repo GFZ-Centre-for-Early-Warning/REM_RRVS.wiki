@@ -9,7 +9,7 @@ While using the RRVS platform requires no information technological knowledge, t
 For reasons of security and privacy, the system requires the user to provide login credentials. On e-mail request any user who is interested in a training possibility is provided credentials which can be used to access a training dataset on the system. This training dataset comprises images and buildings in Cologne. Among the buildings some are already screened so the user can get an impression about how a fully screened building looks like and some are unmodified so the users can experience the screening procedure themselves. The classification is based on the GEM Taxonomy 2.0 and for each attribute and value specifiable via the system there exists a documentation on the GEM glossary:
 https://www.nexus.globalquakemodel.org/gem-building-taxonomy/overview/glossary
 
-##Structure The main application is in the folder webapp. In the root directory are the scripts for running the application (rrvs.wsgi/runserver.py and rrvs_config.py). In scripts are some useful scripts for the application (creation of the database, populating the database and creating tasks).
+## Structure The main application is in the folder webapp. In the root directory are the scripts for running the application (rrvs.wsgi/runserver.py and rrvs_config.py). In scripts are some useful scripts for the application (creation of the database, populating the database and creating tasks).
 
 ## Installation
 
